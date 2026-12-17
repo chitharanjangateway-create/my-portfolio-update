@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Chitharanjan B — Senior Full Stack Developer Portfolio
 
 A modern, responsive personal portfolio built with React.js, JavaScript ES6+, Bootstrap 5, Bootstrap Icons, custom dark-glass CSS, and an Express + Nodemailer backend for contact form email delivery.
@@ -90,3 +91,6 @@ npm run dev:full
 npm run build
 npm run preview
 ```
+=======
+# my-portfolio-update
+>>>>>>> 7230cd29813d62aaf5e5c6f9cc3d0cd0a004c109
