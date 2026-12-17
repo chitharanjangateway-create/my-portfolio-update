@@ -1,0 +1,276 @@
+/* ==========================================================================
+   Shared Layout, Glassmorphism, Ambient Effects & Animations
+   ========================================================================== */
+
+.portfolio-shell {
+  position: relative;
+  min-height: 100vh;
+  isolation: isolate;
+}
+
+/* Floating Ambient Background Orbs */
+.ambient-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ambient-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(110px);
+  opacity: 0.28;
+  animation: orbFloat 18s ease-in-out infinite alternate;
+}
+
+[data-theme='light'] .ambient-orb {
+  opacity: 0.16;
+}
+
+.ambient-orb-1 {
+  width: 480px;
+  height: 480px;
+  top: -120px;
+  left: -100px;
+  background: radial-gradient(circle, #7c3aed, transparent 70%);
+}
+
+.ambient-orb-2 {
+  width: 520px;
+  height: 520px;
+  top: 35%;
+  right: -140px;
+  background: radial-gradient(circle, #3b82f6, transparent 70%);
+  animation-delay: -6s;
+}
+
+.ambient-orb-3 {
+  width: 420px;
+  height: 420px;
+  bottom: -100px;
+  left: 25%;
+  background: radial-gradient(circle, #06b6d4, transparent 70%);
+  animation-delay: -11s;
+}
+
+.ambient-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(circle at 50% 25%, rgba(0, 0, 0, 0.85), transparent 80%);
+}
+
+@keyframes orbFloat {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(40px, 30px, 0) scale(1.1);
+  }
+}
+
+/* Section Rhythm */
+.section-block {
+  padding: 96px 0;
+  position: relative;
+}
+
+.section-header {
+  max-width: 720px;
+  margin-bottom: 3.25rem;
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-cyan);
+  background: var(--gradient-soft);
+  border: 1px solid rgba(59, 130, 246, 0.28);
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+
+.section-title {
+  font-size: clamp(1.9rem, 3.2vw, 2.75rem);
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+  line-height: 1.18;
+}
+
+.section-subtitle {
+  color: var(--text-muted);
+  font-size: 1.03rem;
+  margin-bottom: 0;
+}
+
+.gradient-text {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Glassmorphism Surface */
+.glass-card {
+  background: var(--bg-glass);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--border-subtle);
+  border-radius: 20px;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.32s ease,
+    box-shadow 0.32s ease,
+    background-color 0.32s ease;
+}
+
+.glass-card:hover {
+  border-color: var(--border-glow);
+  box-shadow: var(--shadow-card), var(--shadow-glow);
+}
+
+/* Buttons */
+.btn-gradient {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.78rem 1.5rem;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #ffffff;
+  background: var(--gradient-primary);
+  border: none;
+  box-shadow: 0 10px 26px -8px rgba(99, 102, 241, 0.55);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+  cursor: pointer;
+}
+
+.btn-gradient:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px -6px rgba(99, 102, 241, 0.7);
+  filter: brightness(1.06);
+}
+
+.btn-glass {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.78rem 1.45rem;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(12px);
+  transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+  cursor: pointer;
+}
+
+.btn-glass:hover {
+  color: var(--text-primary);
+  transform: translateY(-2px);
+  border-color: var(--border-glow);
+  background: var(--bg-glass-hover);
+}
+
+/* Scroll Reveal Animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Initial Page Loader */
+.page-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background: var(--bg-primary);
+  transition: opacity 0.45s ease, visibility 0.45s ease;
+}
+
+.page-loader.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.loader-brand {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.loader-bar-track {
+  width: 180px;
+  height: 3px;
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.loader-bar-fill {
+  height: 100%;
+  width: 55%;
+  background: var(--gradient-primary);
+  border-radius: 999px;
+  animation: loaderSlide 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes loaderSlide {
+  from {
+    transform: translateX(-30%);
+  }
+  to {
+    transform: translateX(110%);
+  }
+}
+
+@media (max-width: 767.98px) {
+  .section-block {
+    padding: 68px 0;
+  }
+
+  .section-header {
+    margin-bottom: 2.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

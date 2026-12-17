@@ -1,0 +1,58 @@
+.education-card {
+  padding: 2rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.education-card:hover {
+  transform: translateY(-4px);
+}
+
+.education-icon-wrap {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gradient-soft);
+  border: 1px solid rgba(139, 92, 246, 0.32);
+  color: var(--accent-cyan);
+  font-size: 1.5rem;
+}
+
+.education-level {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent-purple);
+  margin-bottom: 0.45rem;
+}
+
+.education-degree {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.education-institution {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.education-institution i {
+  color: var(--accent-blue);
+  flex-shrink: 0;
+}
+
+@media (max-width: 575.98px) {
+  .education-card {
+    flex-direction: column;
+    padding: 1.5rem;
+  }
+}

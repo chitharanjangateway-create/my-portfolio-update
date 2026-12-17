@@ -1,0 +1,179 @@
+.timeline-wrapper {
+  position: relative;
+  padding-left: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.timeline-rail {
+  position: absolute;
+  top: 12px;
+  bottom: 12px;
+  left: 13px;
+  width: 2px;
+  background: linear-gradient(
+    180deg,
+    var(--accent-purple) 0%,
+    var(--accent-blue) 55%,
+    rgba(6, 182, 212, 0.2) 100%
+  );
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-node {
+  position: absolute;
+  left: -2.5rem;
+  top: 1.75rem;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--bg-primary);
+  border: 2px solid var(--accent-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 18px rgba(59, 130, 246, 0.45);
+  z-index: 1;
+}
+
+.timeline-node-inner {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--gradient-primary);
+}
+
+.timeline-card {
+  padding: 2rem;
+}
+
+.timeline-card:hover {
+  transform: translateY(-3px);
+}
+
+.timeline-period {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent-cyan);
+  background: var(--gradient-soft);
+  border: 1px solid rgba(6, 182, 212, 0.28);
+  padding: 0.3rem 0.78rem;
+  border-radius: 999px;
+}
+
+.timeline-status {
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 0.28rem 0.72rem;
+  border-radius: 999px;
+}
+
+.status-current {
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.32);
+}
+
+[data-theme='light'] .status-current {
+  color: #059669;
+}
+
+.status-past {
+  color: var(--text-secondary);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.timeline-role {
+  font-size: 1.32rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.timeline-company {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 0.98rem;
+}
+
+.timeline-company i {
+  color: var(--accent-purple);
+}
+
+.timeline-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 1.25rem 0;
+}
+
+.impact-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  background: var(--bg-elevated);
+  border: 1px solid rgba(139, 92, 246, 0.28);
+}
+
+.impact-chip i {
+  color: var(--accent-purple);
+  font-size: 0.82rem;
+}
+
+.timeline-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.timeline-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.timeline-list li i {
+  color: var(--accent-cyan);
+  margin-top: 0.22rem;
+  flex-shrink: 0;
+  font-size: 0.88rem;
+}
+
+@media (max-width: 575.98px) {
+  .timeline-wrapper {
+    padding-left: 2rem;
+  }
+
+  .timeline-rail {
+    left: 11px;
+  }
+
+  .timeline-node {
+    left: -2rem;
+    width: 24px;
+    height: 24px;
+  }
+
+  .timeline-card {
+    padding: 1.35rem;
+  }
+}

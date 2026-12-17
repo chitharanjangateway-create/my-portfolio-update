@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#082f49" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="50%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="360" height="360" rx="36" fill="url(#bgGrad)" />
+  <rect width="360" height="360" rx="36" fill="url(#glowGrad)" />
+  <circle cx="180" cy="180" r="142" stroke="url(#accentGrad)" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 8" />
+  <circle cx="180" cy="180" r="118" stroke="url(#accentGrad)" stroke-opacity="0.16" stroke-width="1" />
+  <!-- Stylized minimal silhouette placeholder -->
+  <circle cx="180" cy="136" r="44" fill="url(#accentGrad)" fill-opacity="0.24" stroke="url(#accentGrad)" stroke-width="2" />
+  <path
+    d="M104 282C104 236 138 204 180 204C222 204 256 236 256 282"
+    fill="url(#accentGrad)"
+    fill-opacity="0.18"
+    stroke="url(#accentGrad)"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <text
+    x="180"
+    y="146"
+    text-anchor="middle"
+    fill="#f8fafc"
+    font-family="Plus Jakarta Sans, Inter, sans-serif"
+    font-size="28"
+    font-weight="800"
+    letter-spacing="2"
+  >
+    CB
+  </text>
+  <rect x="98" y="302" width="164" height="28" rx="14" fill="rgba(15, 23, 42, 0.78)" stroke="url(#accentGrad)" stroke-opacity="0.45" />
+  <text
+    x="180"
+    y="320"
+    text-anchor="middle"
+    fill="#cbd5e1"
+    font-family="JetBrains Mono, monospace"
+    font-size="10.5"
+    font-weight="600"
+    letter-spacing="1"
+  >
+    PROFILE PLACEHOLDER
+  </text>
+</svg>
